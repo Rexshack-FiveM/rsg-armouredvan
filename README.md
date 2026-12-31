@@ -37,3 +37,6 @@ Logged: new drivers (`Config.LogHire`), the end of every shift with deliveries a
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
+
+## License
+Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).
